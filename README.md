@@ -19,9 +19,9 @@ TurnPeek reads a ski video on your own phone or computer and tells you what to w
 
 It is free, needs no account, and your video never leaves your device. The first analysis downloads 45 to 60 MB, so use Wi-Fi. One camera cannot measure ski edge angle or pressure under the feet, and TurnPeek does not replace an instructor.
 
-## Star, fork, contribute
+## Star and contribute
 
-If it helps your skiing, a star helps other skiers find it. This repository holds the built app, so a fork with GitHub Pages turned on gives you your own running copy. To change how it works, start from the [source code](https://github.com/haidaitoubaba/SkiCoach-AI-Community), which also has the tests and release notes. MIT licence.
+If it helps your skiing, a star helps other skiers find it. To change how it works, start from the [source code](https://github.com/haidaitoubaba/SkiCoach-AI-Community), which also has the tests and release notes. MIT licence.
 
 ## 中文
 
@@ -42,4 +42,4 @@ If it helps your skiing, a star helps other skiers find it. This repository hold
 
 免费，不用注册，视频不离开你的设备。第一次分析要下载 45 到 60 MB，建议连 Wi-Fi。一个镜头量不出雪板立刃角和脚底压力，弯弯看也不能代替教练。
 
-觉得有用，欢迎点 Star，让更多滑雪的人看到。这个仓库放的是可以直接运行的成品，Fork 后打开 GitHub Pages 就有自己的一份。想修改功能，请从[源代码](https://github.com/haidaitoubaba/SkiCoach-AI-Community)开始。MIT 许可。
+觉得有用，欢迎点 Star，让更多滑雪的人看到。想修改功能，请从[源代码](https://github.com/haidaitoubaba/SkiCoach-AI-Community)开始。MIT 许可。

@@ -6,6 +6,12 @@ See this turn. Know what to practise next.
 
 TurnPeek reads a ski video on your own phone or computer and tells you what to work on.
 
+## Watch
+
+<table><tr><td width="50%"><a href="https://haidaitoubaba.github.io/turnpeek/videos/turnpeek-intro-en.mp4"><img src="videos/turnpeek-intro-en.jpg" alt="Play: what TurnPeek does"></a><br><b>What it does</b> · 1 min</td><td width="50%"><a href="https://haidaitoubaba.github.io/turnpeek/videos/turnpeek-offline-en.mp4"><img src="videos/turnpeek-offline-en.jpg" alt="Play: add TurnPeek to your phone and use it without a signal"></a><br><b>Add it to your phone and use it without a signal</b> · 1 min</td></tr></table>
+
+## What you get
+
 - **Diagnosis:** your stage, what is going well and up to three priorities, each with a drill.
 - **Turns:** loop any turn slowly.
 - **Angles:** tap a number and it is marked on your video.
@@ -22,6 +28,12 @@ If it helps your skiing, a star helps other skiers find it. This repository hold
 **[打开弯弯看](https://haidaitoubaba.github.io/turnpeek/)**，看清这一弯，知道下一趟练什么。
 
 在你自己的手机或电脑上读一段滑雪视频，告诉你该练什么。
+
+### 看视频
+
+<table><tr><td width="50%"><a href="https://haidaitoubaba.github.io/turnpeek/videos/turnpeek-intro-zh.mp4"><img src="videos/turnpeek-intro-zh.jpg" alt="播放：弯弯看能做什么"></a><br><b>弯弯看能做什么</b> · 1 分钟</td><td width="50%"><a href="https://haidaitoubaba.github.io/turnpeek/videos/turnpeek-offline-zh.mp4"><img src="videos/turnpeek-offline-zh.jpg" alt="播放：添加到手机桌面，没信号也能用"></a><br><b>添加到手机桌面，没信号也能用</b> · 1 分钟</td></tr></table>
+
+### 你会看到什么
 
 - **诊断：** 你在哪个阶段、哪些做得好、最该练的最多 3 件事，每件配一个练习。
 - **逐弯：** 循环慢放任意一个弯。
